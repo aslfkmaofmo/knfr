@@ -102,6 +102,7 @@ Here, "persona distillation" mainly refers to extracting expressive style, decis
 - [郭德纲.skill](https://github.com/ByteRax/guodegang-skills) - Distills Guo Degang's expressive structure, practical judgment, and career methods into a reusable methodological perspective.
 - [户晨风.skill](https://github.com/Janlaywss/hu-chenfeng-skill) - Distills Hu Chenfeng's consumer-realist perspective for analyzing spending, cities, and career choices.
 - [Ilya.skill](https://github.com/alchaincyf/ilya-sutskever-skill) - Distills Ilya Sutskever's judgment on scaling, research breakthroughs, and superintelligence into a reusable methodological perspective.
+- [jp-essay](https://github.com/lucasbabur/jp-essay) - Adapts the questioning, reading, outlining, and revision methods in Jordan Peterson's writing guide into a Claude Code essay workflow with an added source-based fact-checking pass.
 - [Justin Bieber ·Skill](https://github.com/fisher-yu-like/justin-bieber-skill) - Justin Bieber's thinking operating system — engaging in conversation with you through his experiences and creative work.
 - [Karl Marx Skill](https://github.com/youaifuou/karl-marx-skill) - Distilled from 17 of Marx's original texts, surfacing his critical framework and dialectical method, with dual output modes for casual dialogue and scholarly analysis.
 - [KarlMarx Skill](https://github.com/baojiachen0214/karlmarx-skill) - Distills structural analysis, contradiction analysis, and practice-based verification methods from Marxist methodology into a framework for deep problem analysis.

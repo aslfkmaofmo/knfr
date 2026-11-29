@@ -105,6 +105,7 @@
 - [郭德纲.skill](https://github.com/ByteRax/guodegang-skills) - 提炼郭德纲的表达结构、处世判断与职业方法，形成可复用的方法论视角。
 - [户晨风.skill](https://github.com/Janlaywss/hu-chenfeng-skill) - 提炼户晨风的消费现实主义视角，用于分析消费、城市与职业选择。
 - [Ilya.skill](https://github.com/alchaincyf/ilya-sutskever-skill) - 提炼 Ilya Sutskever 对规模化、研究突破与超级智能的判断框架，形成可复用的方法论视角。
+- [jp-essay](https://github.com/lucasbabur/jp-essay) - 将 Jordan Peterson 写作指南中的提问、阅读、提纲与修改方法改编为 Claude Code 的文章写作工作流，并加入基于来源的事实核查。
 - [Justin Bieber ·Skill](https://github.com/fisher-yu-like/justin-bieber-skill) - Justin Bieber 的思维操作系统，结合经历与创作与你交谈。
 - [卡尔·马克思的思维框架与批判方法](https://github.com/youaifuou/karl-marx-skill) - 蒸馏自马克思 17 部原典，提炼其批判框架与辩证方法，提供日常对话与学术深析双模式输出。
 - [KarlMarx Skill](https://github.com/baojiachen0214/karlmarx-skill) - 提炼马克思主义的结构分析、矛盾分析与实践检验方法，形成用于深层问题分析的方法论框架。
