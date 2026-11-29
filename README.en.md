@@ -111,6 +111,7 @@ Here, "persona distillation" mainly refers to extracting expressive style, decis
 - [liangxi-skills](https://github.com/1sh1ro/liangxi-skills) - Distills Liangxi's structural trade reading, risk habits, and Chinese trading voice from publicly indexed X posts and trade replays into a reusable methodological perspective.
 - [luxun skill](https://github.com/youaifuou/luxun-skill) - Distilled from Lu Xun's 305 collected works and Xu Shoushang's chronological biography, surfacing his ironic prose, "deceit-and-self-deceit" critique and detached observational frame.
 - [MaoZedong.skill](https://github.com/wwwaapplleecu-source/mao-skill) - Distills Mao Zedong's thought framework and methodological perspective from publicly available writings.
+- [Maoxuan Product Agent](https://github.com/atdy/maoxuan-product-agent) - Distills analytical methods from _On Contradiction_ and _On Practice_ for identifying bottlenecks and testing next steps in digital product work.
 - [毛选.skill](https://github.com/leezythu/maoxuan-skill) - Distills contradiction analysis, base-building thinking, and strategic judgment frameworks from Mao's selected works into a reusable methodological perspective.
 - [MrBeast.skill](https://github.com/alchaincyf/mrbeast-skill) - Distills MrBeast's methods for content concepts, packaging, and audience retention into a reusable creator playbook.
 - [芒格.skill](https://github.com/alchaincyf/munger-skill) - Distills Charlie Munger's interdisciplinary mental models and decision heuristics into a reusable methodological framework.
