@@ -75,7 +75,7 @@
 
 ## 职场与学术关系
 
-- [老板.skill](https://github.com/vogtsw/boss-skills) - 从工作材料中提炼管理者的判断标准、评审风格与沟通预期。
+- [老板.skill](https://github.com/MengxinCHEN-91/boss-skills) - 从工作材料中提炼管理者的判断标准、评审风格与沟通预期（原项目的公开副本）。
 - [同事.skill](https://github.com/titanwings/colleague-skill) - 从团队资料中整理前同事的工作上下文、习惯与沟通方式。
 - [HR.skill](https://github.com/Schlaflied/hr-skill) - 从拒信与招聘流程中整理 HR 的沟通逻辑与决策模式，用于反向拆解筛选标准并重构求职叙事。
 - [大学老师.skill](https://github.com/CommitHu502Craft/professor-skill) - 从课程资料与教师风格中整理复习重点、题型偏好与评分线索。
@@ -114,7 +114,6 @@
 - [鲁迅的思维框架与反讽笔法](https://github.com/youaifuou/luxun-skill) - 蒸馏自鲁迅全集 305 篇及许寿裳年谱，提炼其撕假面的反讽笔法、"瞒和骗"批判框架与冷彻表达视角。
 - [毛泽东.skill](https://github.com/wwwaapplleecu-source/mao-skill) - 基于公开著作提炼毛泽东的思想框架与方法论视角。
 - [毛选.skill](https://github.com/leezythu/maoxuan-skill) - 提炼《毛选》中的矛盾分析、根据地思维与战略判断框架，形成可复用的方法论视角。
-- [米塞斯方法论](https://github.com/LijiayuDeng/mises-perspective) - 提炼路德维希·冯·米塞斯关于人类行为学、经济计算与干预主义批判的分析框架，形成可复用的政治经济学与制度分析方法论视角。
 - [MrBeast.skill](https://github.com/alchaincyf/mrbeast-skill) - 提炼 MrBeast 的内容选题、包装与观众留存方法，形成可复用的创作打法。
 - [芒格.skill](https://github.com/alchaincyf/munger-skill) - 提炼查理·芒格的跨学科心智模型与决策启发式，形成可复用的方法论框架。
 - [纳瓦尔.skill](https://github.com/alchaincyf/naval-skill) - 提炼纳瓦尔关于财富、杠杆与判断力的框架，形成可复用的方法论视角。

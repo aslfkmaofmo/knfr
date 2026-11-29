@@ -72,7 +72,7 @@ Here, "persona distillation" mainly refers to extracting expressive style, decis
 
 ## Workplace and Academic Relationships
 
-- [boss.skill](https://github.com/vogtsw/boss-skills) - Distills a manager's judgment criteria, review style, and communication expectations from work materials.
+- [boss.skill](https://github.com/MengxinCHEN-91/boss-skills) - Distills a manager's judgment criteria, review style, and communication expectations from work materials (public copy of the original project).
 - [colleague.skill](https://github.com/titanwings/colleague-skill) - Organizes a former colleague's work context, habits, and communication style from team materials.
 - [HR.skill](https://github.com/Schlaflied/hr-skill) - Organizes HR communication logic and decision patterns from rejection letters and hiring processes for reverse-engineering screening criteria and reframing a job-seeking narrative.
 - [大学老师.skill](https://github.com/CommitHu502Craft/professor-skill) - Organizes review priorities, exam patterns, and grading cues from course materials and a professor's style.
@@ -111,7 +111,6 @@ Here, "persona distillation" mainly refers to extracting expressive style, decis
 - [luxun skill](https://github.com/youaifuou/luxun-skill) - Distilled from Lu Xun's 305 collected works and Xu Shoushang's chronological biography, surfacing his ironic prose, "deceit-and-self-deceit" critique and detached observational frame.
 - [MaoZedong.skill](https://github.com/wwwaapplleecu-source/mao-skill) - Distills Mao Zedong's thought framework and methodological perspective from publicly available writings.
 - [毛选.skill](https://github.com/leezythu/maoxuan-skill) - Distills contradiction analysis, base-building thinking, and strategic judgment frameworks from Mao's selected works into a reusable methodological perspective.
-- [Mises Method Skill](https://github.com/LijiayuDeng/mises-perspective) - Distills Ludwig von Mises's praxeology, economic calculation, and critique of interventionism into a reusable methodological lens for political economy and institutional analysis.
 - [MrBeast.skill](https://github.com/alchaincyf/mrbeast-skill) - Distills MrBeast's methods for content concepts, packaging, and audience retention into a reusable creator playbook.
 - [芒格.skill](https://github.com/alchaincyf/munger-skill) - Distills Charlie Munger's interdisciplinary mental models and decision heuristics into a reusable methodological framework.
 - [纳瓦尔.skill](https://github.com/alchaincyf/naval-skill) - Distills Naval's frameworks on wealth, leverage, and judgment into a reusable methodological perspective.
