@@ -194,24 +194,35 @@ jobs:
         uses: actions/github-script@v9
         with:
           script: |
-            const branch = `auto/submission-issue-${context.payload.issue.number}`;
-            const response = await github.rest.pulls.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title: `docs: add submission from issue #${context.payload.issue.number}`,
-              head: branch,
-              base: "main",
-              body: [
-                `Automated submission PR for #${context.payload.issue.number}.`,
-                "",
-                `Source issue: #${context.payload.issue.number}`,
-                "",
-                "This PR was generated after a maintainer added the `approved` label.",
-              ].join("\n"),
-            });
+            const issue = context.payload.issue.number;
+            const branch = `auto/submission-issue-${issue}`;
+            const base = context.payload.repository.default_branch;
+            const title = `docs: add submission from issue #${issue}`;
+            const body = `Adds the approved submission from #${issue}.\n\nCloses #${issue}`;
 
-            core.setOutput("number", String(response.data.number));
-            core.setOutput("url", response.data.html_url);
+            try {
+              const { data: pull } = await github.rest.pulls.create({
+                ...context.repo,
+                title,
+                head: branch,
+                base,
+                body,
+              });
+              core.setOutput("number", String(pull.number));
+              core.setOutput("url", pull.html_url);
+            } catch (error) {
+              if (
+                error.status !== 403 ||
+                !error.message.includes("GitHub Actions is not permitted to create or approve pull requests")
+              ) {
+                throw error;
+              }
+              const { owner, repo } = context.repo;
+              const compare = `${context.serverUrl}/${owner}/${repo}/compare/${encodeURIComponent(base)}...${branch}`;
+              const query = new URLSearchParams({ quick_pull: "1", title, body });
+              core.warning("Repository policy requires a maintainer to open the submission PR.");
+              core.setOutput("manual_pr_url", `${compare}?${query}`);
+            }
 
       - name: Trigger submission PR validation
         if: steps.create-pr.outputs.number != ''
@@ -235,16 +246,20 @@ jobs:
               },
             });
 
-      - name: Comment with created PR link
-        if: steps.create-pr.outputs.url != ''
+      - name: Comment with submission PR link
+        if: steps.create-pr.outputs.url != '' || steps.create-pr.outputs.manual_pr_url != ''
         uses: actions/github-script@v9
         with:
           script: |
+            const body = process.env.PR_URL
+              ? `An automated pull request has been created for this approved submission: ${process.env.PR_URL}`
+              : `The approved submission branch is ready. A maintainer can [review it and open the pull request](${process.env.MANUAL_PR_URL}).`;
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
               issue_number: context.payload.issue.number,
-              body: `An automated pull request has been created for this approved submission: ${process.env.PR_URL}`,
+              body,
             });
         env:
           PR_URL: ${{ steps.create-pr.outputs.url }}
+          MANUAL_PR_URL: ${{ steps.create-pr.outputs.manual_pr_url }}

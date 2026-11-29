@@ -14,7 +14,7 @@ This repository collects Agent Skills centered on "persona distillation", with e
 - Fix dead links, repository names, descriptions, or category placement.
 - Improve wording in the READMEs so categories and descriptions are more accurate.
 
-For new inclusion requests, the issue form is the only public intake path. After a maintainer reviews the request and adds the `approved` label, the workflow will generate a pull request automatically.
+For new inclusion requests, the issue form is the only public intake path. After a maintainer reviews the request and adds the `approved` label, the workflow prepares the catalog change for review.
 
 ## Contributions We Discourage
 
@@ -53,7 +53,7 @@ Suggested writing style:
 ## Submission Process
 
 1. If you want to request a new inclusion, start with the issue form and fill in the repository link, category, bilingual names, bilingual descriptions, and rationale.
-2. After review, a maintainer may add the `approved` label to the issue, and the workflow will generate a pull request automatically.
+2. After review, a maintainer may add the `approved` label. The workflow prepares a submission branch and tries to open a pull request. If repository policy blocks GitHub Actions from opening it, a maintainer can review the branch and open the pull request from the link posted on the issue.
 3. If you are fixing existing entries, documentation, or broken links, you can still fork the repository, create a branch, and open a pull request directly.
 4. For direct PR changes, update the affected content in both [`README.md`](./README.md) and [`README.en.md`](./README.en.md). If your change affects inclusion standards or collaboration rules, update the relevant contribution guide as well.
 5. Run formatting locally, then check that entry style, links, and wording remain consistent with the current content.
